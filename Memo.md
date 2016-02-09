@@ -10,3 +10,11 @@ $ sudo vim /etc/tomcat8/server.xml
                redirectPort="8443" />
 ```
 600000のところを任意の値にする。msなのでこの場合は10分
+
+### heap 変更方法
+```
+$ sudo vim /etc/tomcat8/tomcat8.conf
+```
+```
+JAVA_OPTS="-Xmx2048m -Xms256m"
+```
