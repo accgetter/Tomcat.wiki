@@ -18,3 +18,12 @@ $ sudo vim /etc/tomcat8/tomcat8.conf
 ```
 JAVA_OPTS="-Xmx2048m -Xms256m"
 ```
+```
+$ sudo vim /etc/tomcat8/catalina.properties
+```
+```
+# Initial Java Heap Size (in MB)
+wrapper.java.initmemory=512
+# Maximum Java Heap Size (in MB)
+wrapper.java.maxmemory=1024
+```
